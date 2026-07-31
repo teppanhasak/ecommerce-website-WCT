@@ -1,0 +1,178 @@
+[
+  {
+    "id": "GS-1001",
+    "name": "Canvas Field Tote",
+    "category": "Bags",
+    "price": 48.00,
+    "stock": 24,
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&q=80",
+    "description": "Heavy 16oz waxed canvas tote with leather straps and a brass buckle closure. Built for daily carry, ages well with use.",
+    "tags": ["new", "bestseller"]
+  },
+  {
+    "id": "GS-1002",
+    "name": "Wool Utility Jacket",
+    "category": "Apparel",
+    "price": 129.00,
+    "stock": 12,
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&q=80",
+    "description": "Melton wool shell with a corduroy collar. Four patch pockets, brass snaps, boxy fit designed to layer.",
+    "tags": ["bestseller"]
+  },
+  {
+    "id": "GS-1003",
+    "name": "Enamel Camp Mug",
+    "category": "Home",
+    "price": 14.00,
+    "stock": 60,
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=600&q=80",
+    "description": "12oz enamel-coated steel mug with a rolled rim. Dishwasher safe, chips add character.",
+    "tags": []
+  },
+  {
+    "id": "GS-1004",
+    "name": "Leather Notebook Cover",
+    "category": "Accessories",
+    "price": 36.00,
+    "stock": 30,
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1517971071642-34a2d3ecc9cd?w=600&q=80",
+    "description": "Vegetable-tanned leather cover sized for A5 notebooks. Elastic closure, internal card slots.",
+    "tags": ["new"]
+  },
+  {
+    "id": "GS-1005",
+    "name": "Cast Iron Skillet 10in",
+    "category": "Home",
+    "price": 42.00,
+    "stock": 18,
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1620706857370-e1b9770e8bb1?w=600&q=80",
+    "description": "Pre-seasoned cast iron, machined smooth cooking surface. Oven safe to 500F, lasts generations.",
+    "tags": ["bestseller"]
+  },
+  {
+    "id": "GS-1006",
+    "name": "Selvedge Denim Apron",
+    "category": "Apparel",
+    "price": 58.00,
+    "stock": 20,
+    "rating": 4.4,
+    "image": "https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?w=600&q=80",
+    "description": "12oz selvedge denim workshop apron with adjustable neck strap and a tool loop pocket.",
+    "tags": []
+  },
+  {
+    "id": "GS-1007",
+    "name": "Brass Desk Compass",
+    "category": "Accessories",
+    "price": 22.00,
+    "stock": 40,
+    "rating": 4.3,
+    "image": "https://images.unsplash.com/photo-1509281373149-e957c6296406?w=600&q=80",
+    "description": "Solid brass compass with a hinged lid, engraved directional markers. Ships in a muslin pouch.",
+    "tags": ["new"]
+  },
+  {
+    "id": "GS-1008",
+    "name": "Merino Crew Socks (3-pack)",
+    "category": "Apparel",
+    "price": 24.00,
+    "stock": 55,
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1586350977771-b3b0abd50c82?w=600&q=80",
+    "description": "Cushioned merino wool blend crew socks. Reinforced heel and toe, arch support band.",
+    "tags": []
+  },
+  {
+    "id": "GS-1009",
+    "name": "Oak Cutting Board",
+    "category": "Home",
+    "price": 39.00,
+    "stock": 26,
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1594736797933-d0501ba2fe65?w=600&q=80",
+    "description": "Edge-grain red oak board with a routed juice groove and finger grip. Finished in food-safe oil.",
+    "tags": []
+  },
+  {
+    "id": "GS-1010",
+    "name": "Waxed Cotton Cap",
+    "category": "Apparel",
+    "price": 32.00,
+    "stock": 34,
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1521369909029-2afed882baee?w=600&q=80",
+    "description": "Six-panel cap in waxed cotton twill with a leather strap back closure.",
+    "tags": ["new"]
+  },
+  {
+    "id": "GS-1011",
+    "name": "Steel Multi-Tool",
+    "category": "Tools",
+    "price": 54.00,
+    "stock": 22,
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1530124566582-a618bc2615dc?w=600&q=80",
+    "description": "12-function stainless multi-tool with a locking blade and a nylon belt sheath.",
+    "tags": ["bestseller"]
+  },
+  {
+    "id": "GS-1012",
+    "name": "Linen Throw Blanket",
+    "category": "Home",
+    "price": 68.00,
+    "stock": 15,
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1580301762395-83c8b5e8f5f1?w=600&q=80",
+    "description": "Stonewashed linen throw, 50x70in. Softens with every wash, woven fringe edge.",
+    "tags": []
+  },
+  {
+    "id": "GS-1013",
+    "name": "Copper Pour-Over Kettle",
+    "category": "Home",
+    "price": 76.00,
+    "stock": 10,
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80",
+    "description": "Gooseneck kettle in hammered copper with a stay-cool handle. 1L capacity, stovetop safe.",
+    "tags": ["new", "bestseller"]
+  },
+  {
+    "id": "GS-1014",
+    "name": "Canvas Work Gloves",
+    "category": "Tools",
+    "price": 18.00,
+    "stock": 48,
+    "rating": 4.2,
+    "image": "https://images.unsplash.com/photo-1591887752281-4e2b7b5a1b7d?w=600&q=80",
+    "description": "Reinforced canvas gloves with leather palm patches. Elastic wrist for a secure fit.",
+    "tags": []
+  },
+  {
+    "id": "GS-1015",
+    "name": "Ceramic Pour Vase",
+    "category": "Home",
+    "price": 29.00,
+    "stock": 20,
+    "rating": 4.4,
+    "image": "https://images.unsplash.com/photo-1578500494198-246f612d3b3d?w=600&q=80",
+    "description": "Hand-thrown stoneware vase with a matte glaze finish. Each piece is subtly one of a kind.",
+    "tags": []
+  },
+  {
+    "id": "GS-1016",
+    "name": "Recycled Wool Scarf",
+    "category": "Apparel",
+    "price": 34.00,
+    "stock": 28,
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?w=600&q=80",
+    "description": "Brushed scarf woven from recycled wool fiber. Fringed ends, 70in length.",
+    "tags": []
+  }
+]

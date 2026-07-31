@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact — GOODSTOCK</title>
+<link rel="stylesheet" href="css/style.css" />
+<link rel="stylesheet" href="css/navbar.css" />
+<link rel="stylesheet" href="css/product.css" />
+<link rel="stylesheet" href="css/cart.css" />
+<link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body data-page="contact">
+
+<div id="navbar-mount"></div>
+
+<div class="container section-tight">
+  <span class="eyebrow">Get in touch</span>
+  <h1>Contact Us</h1>
+
+  <div class="grid-2" style="gap:56px; margin-top:24px; align-items:flex-start;">
+    <form id="contactForm">
+      <div class="field">
+        <label for="cName">Name</label>
+        <input id="cName" required placeholder="Your name" />
+      </div>
+      <div class="field">
+        <label for="cEmail">Email</label>
+        <input id="cEmail" type="email" required placeholder="you@email.com" />
+      </div>
+      <div class="field">
+        <label for="cSubject">Subject</label>
+        <input id="cSubject" required placeholder="Order question, wholesale, etc." />
+      </div>
+      <div class="field">
+        <label for="cMessage">Message</label>
+        <textarea id="cMessage" rows="6" required placeholder="How can we help?"></textarea>
+      </div>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+
+    <div>
+      <table class="pdp-meta-table">
+        <tr><td>Email</td><td>hello@goodstock.example</td></tr>
+        <tr><td>Phone</td><td>+855 12 345 678</td></tr>
+        <tr><td>Hours</td><td>Mon–Fri, 9am–6pm</td></tr>
+        <tr><td>Location</td><td>Phnom Penh, Cambodia</td></tr>
+      </table>
+      <hr class="rule" />
+      <p>For order issues, include your order ID (format <span class="sku">GS-ORD-XXXXXX</span>) so we can look it up faster.</p>
+    </div>
+  </div>
+</div>
+
+<div style="height:60px;"></div>
+
+<div id="footer-mount"></div>
+
+<script src="js/app.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/search.js"></script>
+<script src="js/filter.js"></script>
+<script src="js/products.js"></script>
+<script src="js/checkout.js"></script>
+<script src="js/darkmode.js"></script>
+<script>
+  document.getElementById('contactForm').addEventListener('submit', (e) => {
+    e.preventDefault();
+    showToast("Message sent — we'll reply within 1 business day");
+    e.target.reset();
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Shop All — GOODSTOCK</title>
+<link rel="stylesheet" href="css/style.css" />
+<link rel="stylesheet" href="css/navbar.css" />
+<link rel="stylesheet" href="css/product.css" />
+<link rel="stylesheet" href="css/cart.css" />
+<link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body data-page="products">
+
+<div id="navbar-mount"></div>
+
+<div class="container" style="padding-top:40px;">
+  <span class="eyebrow">Full Catalog</span>
+  <h1>Shop All Products</h1>
+</div>
+
+<div class="container section-tight" style="padding-bottom:0;">
+
+  <div class="catalog-toolbar">
+    <div class="filter-bar" id="filterBar"></div>
+    <div style="display:flex; align-items:center; gap:16px;">
+      <input type="search" id="pageSearchInput" placeholder="Filter by keyword…" style="width:200px;" />
+      <select class="sort-select" id="sortSelect">
+        <option value="featured">Featured</option>
+        <option value="price-asc">Price: Low to High</option>
+        <option value="price-desc">Price: High to Low</option>
+        <option value="rating-desc">Rating</option>
+        <option value="name-asc">Name: A–Z</option>
+      </select>
+      <span class="result-count" id="resultCount"></span>
+    </div>
+  </div>
+
+  <div class="product-grid" id="productGrid"></div>
+
+  <div class="empty-state" id="catalogEmpty" style="display:none;">
+    <span class="eyebrow">No matches</span>
+    <h2>Nothing fits that search</h2>
+    <p>Try a different keyword or clear the category filter.</p>
+  </div>
+
+</div>
+
+<div style="height:80px;"></div>
+
+<div id="footer-mount"></div>
+
+<script src="js/app.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/search.js"></script>
+<script src="js/filter.js"></script>
+<script src="js/products.js"></script>
+<script src="js/checkout.js"></script>
+<script src="js/darkmode.js"></script>
+</body>
+</html>
